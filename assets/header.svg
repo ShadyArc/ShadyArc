@@ -78,7 +78,7 @@
     <g>
       <animate attributeName="opacity" values="0;0;1" keyTimes="0;.6;1" dur="2.2s" fill="freeze"/>
       <text class="sans" x="37" y="172" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#f8fafc">Umar Lahir</text>
-      <text class="sans" x="40" y="214" font-size="21" fill="#cbd5e1">Full-stack developer. I build the software businesses run on.</text>
+      <text class="sans" x="40" y="214" font-size="21" fill="#cbd5e1">Full-stack developer</text>
     </g>
 
     <!-- a request travelling down the stack and back -->

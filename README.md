@@ -4,7 +4,7 @@
 
 ### Hey, I'm Umar
 
-I'm a full-stack developer. I build the software a business runs on every day: stock, invoicing, approvals, and the reports that keep it all adding up. I work on the whole path of a request, from the React screen someone clicks, through a Go API, down to the SQL Server query that answers it.
+I'm a full-stack developer working on stock, invoicing, approvals, and the reports that keep it all adding up. I work on the whole path of a request, from the React screen someone clicks, through a Go API, down to the SQL Server query that answers it.
 
 ```go
 // whoami.go

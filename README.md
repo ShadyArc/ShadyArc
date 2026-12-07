@@ -4,15 +4,15 @@
 
 ### Hey, I'm Umar
 
-I'm a full-stack developer working on stock, invoicing, approvals, and the reports that keep it all adding up. I work on the whole path of a request, from the React screen someone clicks, through a Go API, down to the SQL Server query that answers it.
+I'm a full-stack developer building production systems end to end. I take a feature from the first screen a user sees, through the API behind it, down to the database logic that makes it work, and I keep it running in production.
 
 ### Where my day goes
 
 | Layer | What I build there |
 | :-- | :-- |
-| **React** | Screens for stock entry, invoicing and approvals, with data grids, filters and printable documents |
-| **Go + Fiber** | The REST API between those screens and the database |
-| **SQL&nbsp;Server** | Stored procedures and functions that hold the business rules for stock, allocations and reporting |
+| **React** | Complex, data-heavy interfaces and multi-step workflows |
+| **Go + Fiber** | The APIs and services that power those interfaces |
+| **SQL&nbsp;Server** | Schema design, stored procedures and the business logic that lives in the database |
 
 ### Side projects
 

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="236" viewBox="0 0 480 236" role="img" aria-labelledby="title desc">
+  <title id="title">QuickCapture</title>
+  <desc id="desc">A Windows app: press Alt and Space anywhere, type a thought, press Enter, and it is saved.</desc>
+  <style>
+    .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1022"/>
+      <stop offset="1" stop-color="#141b3a"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#243049"/>
+      <stop offset="1" stop-color="#1a2338"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="236" rx="18" fill="url(#bg)"/>
+  <rect x=".5" y=".5" width="479" height="235" rx="17.5" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+  <rect x="28" y="0" width="64" height="3" rx="1.5" fill="#22d3ee"/>
+
+  <text class="sans" x="28" y="56" font-size="28" font-weight="700" fill="#f8fafc">QuickCapture</text>
+  <rect x="340" y="32" width="112" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".45"/>
+  <text class="mono" x="396" y="51" font-size="13" text-anchor="middle" fill="#67e8f9">Windows app</text>
+
+  <text class="sans" font-size="16" fill="#cbd5e1">
+    <tspan x="28" y="92">Grab a thought from anywhere in Windows</tspan>
+    <tspan x="28" y="116">without taking your hands off the keyboard.</tspan>
+  </text>
+
+  <!-- keys: Alt + Space, type, Enter -->
+  <g class="mono" font-size="15" text-anchor="middle">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 3;0 3;0 0;0 0" keyTimes="0;.1;.14;.26;.3;1" dur="3.2s" repeatCount="indefinite"/>
+      <rect x="28" y="142" width="64" height="40" rx="8" fill="#0a0f1f"/>
+      <rect x="28" y="138" width="64" height="40" rx="8" fill="url(#cap)" stroke="#334155"/>
+      <text x="60" y="163" fill="#e2e8f0">Alt</text>
+    </g>
+    <text x="106" y="164" fill="#64748b">+</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 3;0 3;0 0;0 0" keyTimes="0;.1;.14;.26;.3;1" dur="3.2s" repeatCount="indefinite"/>
+      <rect x="120" y="142" width="128" height="40" rx="8" fill="#0a0f1f"/>
+      <rect x="120" y="138" width="128" height="40" rx="8" fill="url(#cap)" stroke="#334155"/>
+      <text x="184" y="163" fill="#e2e8f0">Space</text>
+    </g>
+    <text x="268" y="164" fill="#64748b">→</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 3;0 3;0 0;0 0" keyTimes="0;.5;.54;.64;.68;1" dur="3.2s" repeatCount="indefinite"/>
+      <rect x="288" y="142" width="84" height="40" rx="8" fill="#0a0f1f"/>
+      <rect x="288" y="138" width="84" height="40" rx="8" fill="url(#cap)" stroke="#334155"/>
+      <text x="330" y="163" fill="#e2e8f0">Enter</text>
+    </g>
+    <text x="418" y="164" fill="#34d399" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.56;.62;.92;1" dur="3.2s" repeatCount="indefinite"/>✓ saved</text>
+  </g>
+
+  <text class="sans" x="28" y="214" font-size="14" fill="#7dd3fc">View project →</text>
+</svg>

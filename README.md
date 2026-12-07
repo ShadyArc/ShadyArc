@@ -6,28 +6,6 @@
 
 I'm a full-stack developer working on stock, invoicing, approvals, and the reports that keep it all adding up. I work on the whole path of a request, from the React screen someone clicks, through a Go API, down to the SQL Server query that answers it.
 
-```go
-type Developer struct {
-    Name     string
-    Frontend string
-    Backend  string
-    Database string
-    Builds   []string
-}
-
-var me = Developer{
-    Name:     "Umar Lahir",
-    Frontend: "React",
-    Backend:  "Go + Fiber",
-    Database: "SQL Server",
-    Builds: []string{
-        "inventory & stock control",
-        "invoicing, credit notes & allocations",
-        "reports that actually add up",
-    },
-}
-```
-
 ### Where my day goes
 
 | Layer | What I build there |
